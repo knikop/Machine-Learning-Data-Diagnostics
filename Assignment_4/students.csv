@@ -1,0 +1,1206 @@
+student_id,age,prior_gpa,program,region,scholarship,signup_date
+10000,26,2.8,Computer Science,West Island,0,2024-02-08
+10001,26,2.98,Commerce,Longueuil,0,11/16/2024
+10002,22,2.64,Science,Laval,0,2024/1/18
+10003,21,2.27,Commerce,Laval,0,2024-05-06
+10004,23,2.53,Commerce,Montreal,0,02/15/2024
+10005,25,2.21,Engineering,Montreal,0,2024/4/25
+10006,24,2.84,Arts,Other,0,2024-04-06
+10007,24,3.6,Arts,West Island,0,01/14/2024
+10008,23,2.5,Commerce,West Island,0,2024/3/23
+10009,18,2.43,Engineering,Montreal,0,2024-09-12
+10010,21,3.09,Science,West Island,0,12/01/2024
+10011,17,3.01,Computer Science,West Island,0,2024/3/15
+10012,27,2.86,Commerce,Montreal,0,2024-02-13
+10013,17,2.24,Arts,Montreal,1,01/26/2024
+10014,21,2.78,Computer Science,West Island,0,2024/10/18
+10015,34,3.22,Commerce,West Island,0,2024-12-21
+10016,20,1.99,Commerce,Other,0,04/10/2024
+10017,17,2.53,Computer Science,Laval,1,2024/8/25
+10018,22,1.66,Arts,Laval,0,2024-04-23
+10019,28,2.03,Science,Other,0,12/03/2024
+10020,21,1.69,Engineering,Longueuil,1,2024/4/18
+10021,25,2.66,Computer Science,Laval,0,2024-05-25
+10022,22,2.04,Commerce,Montreal,0,06/18/2024
+10023,20,2.96,Engineering,Montreal,0,2024/4/27
+10024,38,2.89,Science,Other,0,2024-07-08
+10025,22,2.69,Computer Science,West Island,0,11/16/2024
+10026,19,1.29,Science,West Island,0,2024/6/15
+10027,20,2.48,Engineering,West Island,0,2024-04-08
+10028,24,2.77,Commerce,Longueuil,0,03/22/2024
+10029,24,2.87,Commerce,Laval,0,2024/5/12
+10030,26,1.88,Commerce,Laval,1,2024-09-18
+10031,23,2.51,Computer Science,Longueuil,0,03/22/2024
+10032,17,2.21,Computer Science,West Island,0,2024/12/20
+10033,25,2.31,Arts,West Island,0,2024-09-03
+10034,20,3.44,Arts,Longueuil,0,05/02/2024
+10035,21,2.32,Commerce,Laval,1,2024/2/23
+10036,17,2.78,Arts,Other,0,2024-02-18
+10037,19,3.33,Commerce,Laval,0,04/04/2024
+10038,18,2.45,Science,Montreal,0,2024/10/4
+10039,22,2.73,Engineering,Longueuil,1,2024-12-14
+10040,17,2.87,Engineering,Montreal,0,12/05/2024
+10041,22,2.84,Science,Laval,0,2024/11/26
+10042,23,2.06,Computer Science,Laval,0,2024-11-07
+10043,17,2.85,Engineering,Montreal,1,06/26/2024
+10044,19,3.62,Science,West Island,0,2024/1/20
+10045,18,1.87,Computer Science,Other,0,2024-07-16
+10046,27,3.32,Engineering,Laval,0,07/19/2024
+10047,17,2.87,Engineering,Montreal,0,2024/10/19
+10048,20,2.42,Commerce,Laval,1,2024-01-08
+10049,17,4.0,Commerce,Other,0,07/14/2024
+10050,20,3.26,Science,Other,0,2024/7/2
+10051,26,2.08,Commerce,Other,0,2024-07-02
+10052,19,2.84,Science,Laval,0,02/26/2024
+10053,23,3.15,Computer Science,Longueuil,0,2024/10/23
+10054,18,2.69,Engineering,Montreal,0,2024-03-21
+10055,32,3.21,Commerce,Other,1,01/03/2024
+10056,27,2.76,Arts,West Island,1,2024/8/17
+10057,28,3.2,Computer Science,Montreal,1,2024-01-20
+10058,17,3.66,Computer Science,West Island,0,11/12/2024
+10059,17,2.39,Arts,Longueuil,0,2024/7/11
+10060,27,2.92,Commerce,Montreal,0,2024-12-20
+10061,21,2.52,Science,Laval,0,09/01/2024
+10062,21,2.88,Commerce,West Island,0,2024/9/13
+10063,24,2.09,Science,Laval,0,2024-09-07
+10064,17,2.45,Arts,Montreal,1,02/12/2024
+10065,26,2.68,Computer Science,Other,1,2024/6/15
+10066,22,3.34,Science,Other,0,2024-01-12
+10067,24,3.49,Commerce,Montreal,0,08/24/2024
+10068,19,2.01,Computer Science,Montreal,0,2024/2/24
+10069,25,2.32,Commerce,Other,0,2024-04-21
+10070,18,3.19,Engineering,Laval,1,02/22/2024
+10071,27,1.6,Commerce,Montreal,0,2024/12/14
+10072,28,2.52,Commerce,Longueuil,0,2024-08-08
+10073,27,2.74,Engineering,West Island,0,02/23/2024
+10074,25,3.55,Arts,Laval,1,2024/11/4
+10075,25,3.21,Commerce,Laval,1,2024-10-17
+10076,17,2.6,Commerce,Laval,0,10/18/2024
+10077,26,2.58,Computer Science,Longueuil,0,2024/12/3
+10078,21,2.65,Computer Science,Laval,0,2024-01-06
+10079,22,3.71,Commerce,Other,0,02/19/2024
+10080,21,2.54,Arts,West Island,1,2024/7/24
+10081,17,2.62,Commerce,West Island,0,2024-11-11
+10082,19,3.01,Arts,Laval,0,10/15/2024
+10083,25,2.73,Computer Science,Montreal,0,2024/11/20
+10084,29,2.68,Arts,Other,0,2024-06-16
+10085,19,2.13,Arts,Laval,0,03/13/2024
+10086,17,2.79,Commerce,Longueuil,1,2024/1/18
+10087,29,2.53,Engineering,Longueuil,0,2024-02-20
+10088,18,3.5,Commerce,West Island,0,11/22/2024
+10089,32,3.19,Computer Science,West Island,0,2024/5/16
+10090,22,2.79,Commerce,Montreal,0,2024-08-18
+10091,18,3.2,Commerce,Montreal,0,06/06/2024
+10092,27,2.6,Science,West Island,0,2024/3/5
+10093,30,3.43,Engineering,Other,0,2024-01-22
+10094,17,2.8,Computer Science,Other,0,06/07/2024
+10095,30,3.15,Computer Science,Other,1,2024/11/12
+10096,21,2.03,Commerce,Montreal,0,2024-10-24
+10097,29,3.01,Computer Science,Other,1,04/04/2024
+10098,20,1.79,Computer Science,Laval,0,2024/2/19
+10099,17,1.58,Computer Science,Laval,0,2024-08-07
+10100,25,2.62,Science,West Island,1,08/17/2024
+10101,27,2.26,Science,Laval,1,2024/11/23
+10102,32,2.9,Arts,Longueuil,0,2024-04-23
+10103,31,4.15,Commerce,Other,0,08/21/2024
+10104,25,2.3,Arts,Other,0,2024/12/14
+10105,21,2.43,Arts,Longueuil,0,2024-02-15
+10106,19,2.92,Science,Longueuil,0,11/05/2024
+10107,21,3.1,Computer Science,Laval,0,2024/3/4
+10108,18,2.69,Arts,Laval,0,2024-10-21
+10109,21,2.68,Computer Science,Montreal,0,05/02/2024
+10110,17,3.22,Commerce,Longueuil,0,2024/12/26
+10111,23,3.11,Engineering,Laval,0,2024-04-06
+10112,22,2.18,Commerce,West Island,0,11/20/2024
+10113,35,2.75,Computer Science,West Island,0,2024/5/13
+10114,26,2.82,Engineering,Laval,0,2024-08-17
+10115,20,2.17,Computer Science,West Island,0,02/21/2024
+10116,25,2.96,Arts,Other,0,2024/3/8
+10117,17,2.29,Science,Laval,0,2024-11-23
+10118,19,3.38,Commerce,Longueuil,0,09/21/2024
+10119,17,2.92,Engineering,Other,1,2024/3/16
+10120,29,2.85,Computer Science,Montreal,1,2024-02-16
+10121,25,2.45,Commerce,Longueuil,0,10/11/2024
+10122,17,2.73,Commerce,Laval,0,2024/8/27
+10123,22,1.6,Commerce,Longueuil,0,2024-04-11
+10124,27,2.12,Arts,Laval,0,06/07/2024
+10125,24,3.02,Science,Laval,1,2024/7/16
+10126,24,1.52,Computer Science,Montreal,0,2024-06-25
+10127,18,3.31,Science,Longueuil,0,11/26/2024
+10128,19,1.75,Engineering,West Island,0,2024/7/16
+10129,22,3.25,Science,Laval,0,2024-02-11
+10130,27,2.29,Science,Montreal,0,05/21/2024
+10131,18,3.27,Science,Other,0,2024/10/16
+10132,17,2.88,Arts,Montreal,0,2024-01-23
+10133,28,1.88,Commerce,Longueuil,0,07/23/2024
+10134,17,3.55,Engineering,Laval,0,2024/4/19
+10135,27,3.67,Commerce,Laval,0,2024-10-27
+10136,23,2.76,Arts,Other,0,12/18/2024
+10137,26,2.64,Commerce,Longueuil,0,2024/1/27
+10138,31,2.7,Science,Other,0,2024-04-18
+10139,25,2.21,Arts,Other,0,05/06/2024
+10140,26,3.46,Science,West Island,0,2024/11/17
+10141,17,2.47,Computer Science,West Island,0,2024-05-21
+10142,19,2.77,Engineering,West Island,0,12/12/2024
+10143,25,2.32,Commerce,Montreal,0,2024/5/5
+10144,30,2.42,Engineering,West Island,1,2024-05-10
+10145,29,2.03,Engineering,Longueuil,1,12/22/2024
+10146,34,3.55,Engineering,Longueuil,1,2024/6/6
+10147,24,2.71,Computer Science,Longueuil,0,2024-09-01
+10148,23,3.38,Computer Science,Other,1,08/24/2024
+10149,27,2.81,Computer Science,Montreal,1,2024/6/27
+10150,22,2.38,Commerce,West Island,0,2024-09-24
+10151,22,2.6,Engineering,Other,1,05/22/2024
+10152,17,2.46,Science,Other,1,2024/5/20
+10153,27,2.8,Arts,Other,0,2024-05-15
+10154,17,2.57,Commerce,Montreal,0,01/18/2024
+10155,25,2.62,Commerce,Montreal,0,2024/11/21
+10156,17,1.97,Commerce,Laval,0,2024-04-09
+10157,27,2.32,Arts,Longueuil,0,12/06/2024
+10158,17,3.79,Computer Science,Montreal,0,2024/9/19
+10159,26,2.4,Engineering,Laval,1,2024-08-17
+10160,17,2.17,Arts,Montreal,1,12/27/2024
+10161,20,3.0,Science,Laval,0,2024/5/12
+10162,28,3.64,Arts,Longueuil,0,2024-03-12
+10163,18,1.93,Computer Science,Laval,1,12/04/2024
+10164,22,2.67,Computer Science,Longueuil,0,2024/2/1
+10165,20,2.42,Arts,Montreal,0,2024-04-04
+10166,17,1.74,Engineering,West Island,0,09/16/2024
+10167,24,3.24,Science,West Island,0,2024/11/27
+10168,24,2.79,Arts,West Island,0,2024-04-04
+10169,17,2.84,Computer Science,Laval,1,12/05/2024
+10170,25,2.35,Arts,Other,0,2024/1/19
+10171,18,3.07,Engineering,West Island,1,2024-10-09
+10172,17,2.48,Computer Science,Laval,0,07/02/2024
+10173,22,2.71,Computer Science,Other,1,2024/4/24
+10174,19,2.14,Science,Other,1,2024-10-05
+10175,33,2.07,Science,Longueuil,0,12/12/2024
+10176,17,3.6,Arts,Longueuil,0,2024/4/21
+10177,26,2.5,Computer Science,Laval,1,2024-04-22
+10178,27,2.98,Computer Science,Laval,0,01/26/2024
+10179,17,2.78,Computer Science,Montreal,0,2024/10/16
+10180,17,2.54,Science,Montreal,0,2024-12-04
+10181,25,2.5,Commerce,West Island,0,01/03/2024
+10182,20,3.18,Science,West Island,0,2024/7/18
+10183,24,2.62,Science,West Island,0,2024-05-15
+10184,28,2.71,Commerce,Other,1,11/07/2024
+10185,20,2.81,Computer Science,West Island,0,2024/2/5
+10186,17,3.51,Computer Science,Laval,0,2024-10-10
+10187,17,3.21,Arts,Montreal,0,12/08/2024
+10188,23,3.03,Engineering,Longueuil,0,2024/8/10
+10189,17,2.46,Arts,Montreal,1,2024-05-10
+10190,24,1.97,Science,West Island,0,03/21/2024
+10191,23,3.37,Computer Science,Other,1,2024/5/13
+10192,17,3.38,Computer Science,West Island,0,2024-07-23
+10193,31,2.72,Computer Science,West Island,0,06/14/2024
+10194,27,3.13,Engineering,Other,0,2024/7/8
+10195,26,3.27,Engineering,Montreal,1,2024-01-25
+10196,17,3.3,Science,Longueuil,0,02/18/2024
+10197,20,3.35,Science,West Island,0,2024/10/23
+10198,19,2.53,Science,Other,1,2024-05-07
+10199,20,3.71,Computer Science,Montreal,0,01/27/2024
+10200,17,2.05,Engineering,Montreal,0,2024/12/18
+10201,24,3.32,Arts,West Island,0,2024-03-11
+10202,23,3.1,Computer Science,West Island,1,12/07/2024
+10203,24,3.32,Commerce,Longueuil,0,2024/11/3
+10204,19,3.93,Science,Montreal,1,2024-06-01
+10205,28,3.69,Commerce,West Island,0,05/06/2024
+10206,23,2.11,Engineering,Longueuil,0,2024/12/9
+10207,17,1.79,Engineering,Montreal,0,2024-04-15
+10208,19,3.29,Science,Montreal,0,05/11/2024
+10209,22,2.19,Arts,Other,0,2024/5/2
+10210,27,2.79,Engineering,Other,1,2024-05-04
+10211,20,3.3,Computer Science,Other,1,01/01/2024
+10212,21,1.81,Computer Science,Montreal,0,2024/7/2
+10213,19,1.53,Arts,Other,1,2024-04-09
+10214,25,2.96,Engineering,Longueuil,0,05/18/2024
+10215,20,2.83,Computer Science,West Island,0,2024/6/5
+10216,19,2.65,Science,West Island,0,2024-12-24
+10217,18,2.82,Commerce,Laval,0,06/27/2024
+10218,25,2.28,Science,Laval,0,2024/4/17
+10219,19,1.89,Computer Science,Other,0,2024-12-02
+10220,17,2.7,Engineering,Other,0,02/05/2024
+10221,25,2.22,Engineering,West Island,0,2024/11/14
+10222,18,1.81,Computer Science,Longueuil,1,2024-06-26
+10223,24,3.1,Arts,West Island,0,08/27/2024
+10224,24,2.76,Science,Other,0,2024/12/20
+10225,28,3.04,Computer Science,West Island,1,2024-01-25
+10226,27,2.21,Arts,Laval,0,03/03/2024
+10227,19,2.41,Arts,Laval,1,2024/3/14
+10228,21,2.2,Commerce,Other,0,2024-08-13
+10229,17,2.27,Computer Science,Other,0,07/06/2024
+10230,30,2.92,Computer Science,Montreal,1,2024/2/16
+10231,24,2.33,Science,West Island,0,2024-10-16
+10232,29,3.01,Science,Longueuil,0,08/27/2024
+10233,20,3.0,Arts,Laval,0,2024/5/2
+10234,17,4.02,Arts,Longueuil,0,2024-04-09
+10235,30,1.96,Arts,Laval,0,08/05/2024
+10236,22,3.33,Engineering,Other,0,2024/8/7
+10237,23,2.75,Science,Montreal,0,2024-06-09
+10238,22,2.79,Computer Science,West Island,0,10/10/2024
+10239,25,1.93,Science,Longueuil,0,2024/5/26
+10240,25,2.52,Computer Science,Other,0,2024-01-09
+10241,17,3.25,Computer Science,Other,0,04/14/2024
+10242,27,2.75,Computer Science,Longueuil,0,2024/3/5
+10243,19,2.85,Engineering,Laval,0,2024-01-06
+10244,20,2.63,Engineering,West Island,1,09/06/2024
+10245,31,3.49,Commerce,Laval,0,2024/4/16
+10246,27,2.79,Computer Science,Longueuil,0,2024-06-09
+10247,20,1.48,Computer Science,Other,0,04/08/2024
+10248,17,2.38,Commerce,Montreal,0,2024/1/15
+10249,23,1.62,Commerce,Montreal,0,2024-06-01
+10250,25,0.85,Commerce,Laval,0,05/24/2024
+10251,22,2.48,Commerce,Montreal,0,2024/7/2
+10252,17,3.6,Commerce,Montreal,0,2024-08-12
+10253,18,2.83,Science,West Island,0,11/27/2024
+10254,17,2.1,Commerce,Montreal,0,2024/2/5
+10255,23,2.24,Computer Science,Montreal,0,2024-10-02
+10256,26,3.48,Computer Science,Montreal,0,08/14/2024
+10257,27,2.89,Commerce,West Island,0,2024/1/18
+10258,18,2.83,Computer Science,Montreal,0,2024-10-11
+10259,23,2.77,Science,Other,0,02/06/2024
+10260,25,2.82,Engineering,West Island,1,2024/2/19
+10261,19,3.28,Engineering,Longueuil,1,2024-07-16
+10262,21,3.13,Commerce,Montreal,0,07/10/2024
+10263,33,2.93,Commerce,Montreal,0,2024/10/17
+10264,23,2.17,Science,Other,0,2024-04-23
+10265,26,3.11,Engineering,Laval,0,03/14/2024
+10266,20,2.39,Commerce,Longueuil,1,2024/2/11
+10267,22,3.46,Commerce,Longueuil,0,2024-09-17
+10268,17,2.04,Engineering,Longueuil,0,11/14/2024
+10269,22,2.72,Arts,Other,0,2024/2/3
+10270,28,2.8,Commerce,Montreal,0,2024-12-25
+10271,32,2.01,Arts,West Island,0,11/04/2024
+10272,28,3.83,Commerce,West Island,0,2024/2/21
+10273,25,3.68,Arts,West Island,1,2024-11-12
+10274,22,2.52,Science,Other,0,09/22/2024
+10275,19,3.26,Commerce,Longueuil,0,2024/11/15
+10276,21,3.03,Commerce,Other,0,2024-10-23
+10277,25,1.23,Computer Science,Laval,1,08/13/2024
+10278,18,2.95,Science,Laval,0,2024/1/7
+10279,27,2.76,Science,West Island,0,2024-02-21
+10280,17,2.85,Computer Science,Longueuil,0,11/23/2024
+10281,17,2.15,Commerce,Montreal,0,2024/4/14
+10282,17,2.64,Commerce,Longueuil,0,2024-05-26
+10283,17,2.69,Arts,Longueuil,0,03/20/2024
+10284,17,3.51,Engineering,West Island,0,2024/5/26
+10285,28,3.0,Science,Other,1,2024-05-06
+10286,21,2.8,Arts,West Island,0,05/26/2024
+10287,23,3.72,Engineering,Laval,0,2024/6/21
+10288,28,2.47,Commerce,Longueuil,0,2024-02-26
+10289,28,2.57,Engineering,West Island,0,06/10/2024
+10290,19,1.71,Engineering,Montreal,1,2024/3/16
+10291,29,3.74,Engineering,West Island,1,2024-09-25
+10292,24,3.38,Computer Science,Longueuil,1,07/19/2024
+10293,22,3.35,Engineering,Montreal,0,2024/10/8
+10294,24,3.2,Computer Science,Laval,1,2024-10-08
+10295,17,2.87,Commerce,Other,0,06/26/2024
+10296,18,2.93,Arts,Laval,0,2024/7/19
+10297,21,2.65,Computer Science,Laval,0,2024-10-02
+10298,25,2.68,Computer Science,Other,0,12/07/2024
+10299,20,2.83,Computer Science,Other,0,2024/6/16
+10300,21,3.71,Arts,Laval,1,2024-06-06
+10301,27,3.13,Computer Science,Laval,0,08/13/2024
+10302,29,2.76,Commerce,Laval,0,2024/5/19
+10303,26,2.45,Engineering,West Island,0,2024-06-03
+10304,28,2.42,Computer Science,Montreal,0,12/07/2024
+10305,20,3.76,Computer Science,Other,0,2024/9/24
+10306,20,3.1,Commerce,Montreal,0,2024-01-02
+10307,24,2.84,Computer Science,Other,0,07/04/2024
+10308,20,2.59,Arts,Other,0,2024/7/23
+10309,19,2.13,Science,Longueuil,0,2024-10-19
+10310,30,2.76,Computer Science,Longueuil,0,12/13/2024
+10311,21,3.32,Computer Science,Montreal,0,2024/8/24
+10312,17,2.56,Commerce,Longueuil,1,2024-05-06
+10313,24,2.66,Commerce,West Island,1,12/01/2024
+10314,31,2.67,Engineering,West Island,0,2024/2/22
+10315,22,2.87,Engineering,Longueuil,0,2024-08-18
+10316,28,1.84,Science,West Island,0,09/10/2024
+10317,20,2.66,Arts,Montreal,0,2024/10/16
+10318,20,2.29,Science,Montreal,0,2024-04-03
+10319,19,3.33,Commerce,Laval,0,04/09/2024
+10320,21,2.34,Commerce,Montreal,0,2024/11/16
+10321,31,3.15,Science,Other,0,2024-10-23
+10322,17,3.71,Science,West Island,0,09/09/2024
+10323,30,2.61,Commerce,Longueuil,1,2024/3/2
+10324,17,2.44,Science,West Island,0,2024-04-03
+10325,21,2.91,Commerce,Montreal,0,04/09/2024
+10326,26,2.8,Computer Science,West Island,1,2024/3/17
+10327,25,2.2,Engineering,West Island,0,2024-11-20
+10328,23,3.08,Arts,Other,0,09/19/2024
+10329,17,4.01,Engineering,Longueuil,0,2024/6/24
+10330,24,2.65,Commerce,West Island,1,2024-09-19
+10331,17,2.68,Arts,Other,0,12/19/2024
+10332,35,2.17,Science,Laval,0,2024/5/17
+10333,21,2.99,Computer Science,Longueuil,0,2024-09-18
+10334,23,2.05,Commerce,West Island,1,08/20/2024
+10335,17,2.14,Commerce,Montreal,1,2024/1/27
+10336,20,3.57,Engineering,Longueuil,0,2024-12-05
+10337,17,2.26,Arts,Montreal,0,03/18/2024
+10338,27,3.45,Science,West Island,0,2024/1/4
+10339,21,3.71,Computer Science,Montreal,0,2024-10-06
+10340,25,2.96,Computer Science,Montreal,0,03/26/2024
+10341,19,3.13,Computer Science,Other,0,2024/11/11
+10342,19,3.97,Science,Laval,0,2024-10-16
+10343,28,2.68,Commerce,Laval,0,04/06/2024
+10344,17,2.44,Computer Science,Longueuil,0,2024/7/14
+10345,17,1.99,Computer Science,Laval,1,2024-06-01
+10346,24,2.83,Commerce,Longueuil,0,07/16/2024
+10347,17,3.69,Engineering,Other,0,2024/8/26
+10348,20,3.38,Science,Montreal,0,2024-03-19
+10349,27,2.23,Commerce,Laval,1,05/18/2024
+10350,18,2.29,Arts,Laval,0,2024/8/15
+10351,26,2.5,Arts,West Island,0,2024-05-09
+10352,19,2.98,Commerce,Longueuil,1,08/21/2024
+10353,29,2.68,Computer Science,Other,0,2024/12/11
+10354,29,2.93,Computer Science,Montreal,0,2024-05-10
+10355,20,2.98,Science,Other,0,11/15/2024
+10356,21,2.62,Arts,Montreal,0,2024/5/27
+10357,18,2.78,Computer Science,Montreal,0,2024-11-20
+10358,23,2.92,Science,Longueuil,0,10/19/2024
+10359,28,2.75,Engineering,Longueuil,1,2024/3/4
+10360,17,3.1,Engineering,Other,0,2024-11-22
+10361,27,3.92,Engineering,Laval,0,04/12/2024
+10362,17,3.16,Engineering,Longueuil,0,2024/7/17
+10363,18,2.83,Computer Science,West Island,0,2024-09-16
+10364,17,1.79,Computer Science,West Island,1,07/22/2024
+10365,33,3.03,Science,Laval,1,2024/1/1
+10366,22,1.63,Science,Montreal,0,2024-12-03
+10367,23,1.95,Commerce,Montreal,0,02/08/2024
+10368,19,3.31,Commerce,Longueuil,0,2024/6/6
+10369,27,3.22,Arts,Laval,0,2024-01-19
+10370,17,2.71,Engineering,Longueuil,0,09/04/2024
+10371,22,1.77,Arts,Montreal,0,2024/2/3
+10372,33,2.58,Engineering,Montreal,1,2024-03-15
+10373,20,2.39,Commerce,West Island,1,11/02/2024
+10374,22,3.18,Commerce,West Island,0,2024/2/22
+10375,25,4.15,Engineering,Laval,0,2024-06-09
+10376,18,2.93,Science,Longueuil,0,11/09/2024
+10377,22,2.33,Commerce,Longueuil,0,2024/11/17
+10378,27,2.1,Computer Science,Montreal,1,2024-03-27
+10379,23,2.77,Science,Laval,0,11/08/2024
+10380,24,2.69,Computer Science,Laval,1,2024/8/7
+10381,20,2.11,Computer Science,Laval,0,2024-03-10
+10382,24,2.87,Commerce,West Island,1,05/22/2024
+10383,22,2.11,Arts,Laval,0,2024/4/26
+10384,29,3.47,Arts,Longueuil,1,2024-08-05
+10385,26,3.44,Engineering,Laval,0,01/01/2024
+10386,21,3.45,Computer Science,Longueuil,0,2024/12/9
+10387,17,2.52,Science,West Island,0,2024-05-09
+10388,26,3.11,Science,Longueuil,0,09/21/2024
+10389,26,2.72,Engineering,Montreal,0,2024/9/19
+10390,17,2.57,Commerce,Other,1,2024-10-21
+10391,17,2.6,Commerce,West Island,1,03/11/2024
+10392,17,2.02,Science,West Island,0,2024/3/12
+10393,27,1.93,Commerce,Laval,0,2024-09-26
+10394,17,3.28,Science,Laval,0,11/02/2024
+10395,20,2.69,Commerce,Montreal,1,2024/4/1
+10396,23,2.93,Arts,Longueuil,0,2024-06-01
+10397,28,3.4,Arts,Montreal,0,10/23/2024
+10398,22,1.76,Arts,Longueuil,1,2024/12/14
+10399,21,2.33,Commerce,Other,0,2024-03-19
+10400,19,2.91,Computer Science,Other,0,03/18/2024
+10401,30,3.04,Science,Montreal,0,2024/8/22
+10402,27,2.57,Commerce,Longueuil,0,2024-05-15
+10403,22,3.42,Engineering,Laval,0,11/09/2024
+10404,17,2.93,Science,Montreal,0,2024/11/4
+10405,18,2.07,Computer Science,Other,1,2024-12-12
+10406,25,2.24,Computer Science,Montreal,0,05/06/2024
+10407,18,3.28,Engineering,Montreal,0,2024/6/26
+10408,26,3.08,Computer Science,Montreal,1,2024-12-21
+10409,24,1.66,Engineering,Laval,0,12/08/2024
+10410,23,3.61,Computer Science,Laval,0,2024/11/14
+10411,25,3.16,Arts,Laval,1,2024-01-13
+10412,24,3.61,Engineering,Laval,0,12/17/2024
+10413,18,2.57,Engineering,Other,0,2024/3/26
+10414,20,2.62,Commerce,Other,1,2024-12-08
+10415,34,2.12,Science,Montreal,0,08/17/2024
+10416,17,4.3,Computer Science,Montreal,0,2024/1/14
+10417,20,2.69,Computer Science,Other,0,2024-02-26
+10418,27,3.75,Science,West Island,1,01/06/2024
+10419,21,2.41,Computer Science,Montreal,1,2024/4/18
+10420,18,2.9,Computer Science,Montreal,0,2024-03-03
+10421,17,1.8,Commerce,Longueuil,0,12/15/2024
+10422,25,2.57,Science,Montreal,0,2024/3/26
+10423,27,3.39,Engineering,West Island,0,2024-12-20
+10424,29,2.05,Science,Other,0,02/01/2024
+10425,22,3.44,Commerce,Longueuil,0,2024/1/27
+10426,27,3.0,Computer Science,Other,1,2024-08-15
+10427,17,2.17,Engineering,Longueuil,0,09/16/2024
+10428,23,2.5,Engineering,Other,0,2024/7/26
+10429,19,2.52,Arts,Longueuil,1,2024-12-16
+10430,23,2.77,Computer Science,Laval,0,08/06/2024
+10431,26,2.48,Engineering,Laval,0,2024/5/12
+10432,27,2.3,Computer Science,Montreal,0,2024-12-21
+10433,17,2.62,Commerce,Other,0,08/11/2024
+10434,28,2.18,Commerce,Montreal,0,2024/11/5
+10435,20,2.03,Computer Science,Longueuil,0,2024-06-11
+10436,17,2.77,Arts,Laval,0,10/03/2024
+10437,21,3.33,Commerce,West Island,1,2024/2/3
+10438,17,1.88,Computer Science,West Island,0,2024-09-04
+10439,22,2.8,Arts,Longueuil,0,12/14/2024
+10440,23,2.41,Engineering,Montreal,1,2024/3/9
+10441,21,2.21,Commerce,Other,0,2024-03-05
+10442,25,3.31,Computer Science,Other,1,01/20/2024
+10443,20,2.49,Science,Laval,1,2024/1/17
+10444,22,3.7,Science,Longueuil,0,2024-08-23
+10445,17,2.33,Arts,Montreal,0,03/05/2024
+10446,22,3.03,Commerce,Longueuil,0,2024/6/17
+10447,18,2.66,Science,Other,0,2024-03-08
+10448,20,2.35,Computer Science,Other,1,09/14/2024
+10449,22,3.15,Engineering,Longueuil,0,2024/11/13
+10450,23,2.71,Engineering,Longueuil,0,2024-08-16
+10451,17,3.16,Arts,West Island,0,02/16/2024
+10452,17,2.77,Commerce,Longueuil,1,2024/10/25
+10453,20,2.15,Engineering,West Island,1,2024-01-17
+10454,24,2.74,Engineering,Other,0,07/10/2024
+10455,24,2.83,Commerce,West Island,0,2024/4/22
+10456,26,3.38,Computer Science,West Island,0,2024-06-05
+10457,29,2.26,Commerce,Other,1,10/21/2024
+10458,24,2.78,Commerce,Montreal,0,2024/9/16
+10459,22,1.77,Engineering,West Island,1,2024-10-08
+10460,17,3.19,Commerce,Laval,0,11/21/2024
+10461,17,2.15,Engineering,Montreal,0,2024/8/4
+10462,20,1.72,Computer Science,Montreal,0,2024-04-01
+10463,23,2.76,Engineering,Other,1,04/08/2024
+10464,23,3.46,Computer Science,West Island,1,2024/7/14
+10465,22,1.89,Computer Science,Montreal,0,2024-10-18
+10466,21,2.15,Engineering,Longueuil,0,07/09/2024
+10467,25,2.35,Commerce,Other,1,2024/9/16
+10468,23,2.12,Computer Science,Other,0,2024-08-27
+10469,23,3.03,Science,Montreal,1,01/27/2024
+10470,24,2.32,Arts,Laval,0,2024/12/20
+10471,19,2.37,Commerce,West Island,1,2024-07-09
+10472,17,3.15,Arts,Laval,0,05/13/2024
+10473,24,2.35,Commerce,West Island,0,2024/6/22
+10474,24,3.06,Science,West Island,0,2024-06-24
+10475,21,2.22,Science,Montreal,0,11/26/2024
+10476,20,2.07,Science,Montreal,0,2024/10/11
+10477,33,1.7,Science,West Island,1,2024-04-10
+10478,18,3.92,Engineering,Other,1,07/10/2024
+10479,21,2.61,Computer Science,Longueuil,0,2024/10/22
+10480,23,2.95,Computer Science,Other,1,2024-05-26
+10481,17,2.78,Engineering,Montreal,0,08/16/2024
+10482,23,2.9,Commerce,Laval,1,2024/8/12
+10483,31,2.83,Science,Other,0,2024-03-18
+10484,27,3.94,Computer Science,Montreal,0,04/12/2024
+10485,25,2.18,Commerce,Longueuil,0,2024/6/16
+10486,25,1.87,Computer Science,West Island,0,2024-11-06
+10487,23,2.19,Arts,Longueuil,0,09/03/2024
+10488,27,2.0,Commerce,Laval,0,2024/6/11
+10489,21,3.25,Science,Other,0,2024-07-08
+10490,20,3.29,Engineering,Other,0,10/05/2024
+10491,23,2.22,Commerce,Laval,0,2024/2/27
+10492,27,1.97,Computer Science,West Island,0,2024-06-19
+10493,24,2.59,Computer Science,Montreal,0,06/11/2024
+10494,25,3.63,Science,Montreal,1,2024/2/27
+10495,17,1.11,Engineering,Other,1,2024-05-03
+10496,28,3.12,Engineering,West Island,0,12/10/2024
+10497,34,2.15,Science,Montreal,0,2024/2/24
+10498,29,3.42,Computer Science,Laval,0,2024-02-27
+10499,20,2.15,Arts,Other,0,12/22/2024
+10500,18,2.63,Commerce,Other,0,2024/5/6
+10501,23,1.9,Computer Science,Laval,0,2024-01-16
+10502,17,2.21,Commerce,Montreal,0,04/02/2024
+10503,26,3.63,Science,Other,0,2024/9/2
+10504,19,3.29,Commerce,Other,0,2024-11-24
+10505,27,2.56,Commerce,Longueuil,0,09/01/2024
+10506,29,2.28,Arts,Other,0,2024/7/3
+10507,17,1.66,Computer Science,West Island,0,2024-03-03
+10508,23,2.56,Arts,Other,0,02/20/2024
+10509,19,2.78,Science,West Island,1,2024/10/17
+10510,17,2.75,Computer Science,Longueuil,0,2024-02-06
+10511,19,2.74,Engineering,Laval,0,07/12/2024
+10512,21,2.13,Engineering,Other,0,2024/6/26
+10513,27,2.76,Arts,Longueuil,0,2024-12-06
+10514,17,2.78,Science,Montreal,0,03/02/2024
+10515,27,3.57,Computer Science,West Island,0,2024/8/18
+10516,32,3.92,Commerce,Laval,0,2024-11-03
+10517,25,2.72,Science,Montreal,0,07/16/2024
+10518,25,2.34,Commerce,Montreal,1,2024/7/7
+10519,22,2.76,Computer Science,Other,0,2024-01-01
+10520,17,2.44,Arts,Montreal,0,11/18/2024
+10521,25,2.35,Arts,Other,0,2024/11/21
+10522,24,2.76,Computer Science,Other,0,2024-12-09
+10523,26,2.17,Science,Laval,0,04/05/2024
+10524,35,3.16,Computer Science,Longueuil,0,2024/3/27
+10525,26,2.74,Science,Laval,1,2024-02-07
+10526,24,2.95,Computer Science,West Island,0,11/07/2024
+10527,30,2.69,Arts,Laval,0,2024/3/10
+10528,17,2.36,Computer Science,Other,0,2024-10-07
+10529,17,2.23,Commerce,West Island,0,07/07/2024
+10530,20,2.66,Commerce,Longueuil,0,2024/12/25
+10531,19,2.47,Engineering,Longueuil,0,2024-07-03
+10532,25,2.94,Computer Science,Montreal,0,11/23/2024
+10533,20,2.8,Arts,Laval,0,2024/6/15
+10534,31,1.98,Computer Science,West Island,1,2024-06-01
+10535,30,2.84,Computer Science,West Island,1,05/05/2024
+10536,26,1.99,Engineering,Laval,0,2024/9/18
+10537,20,2.43,Science,Montreal,1,2024-08-16
+10538,25,2.62,Engineering,Laval,0,05/07/2024
+10539,26,1.55,Computer Science,West Island,0,2024/1/8
+10540,17,2.85,Science,Longueuil,1,2024-06-26
+10541,24,2.89,Commerce,West Island,1,07/20/2024
+10542,26,2.71,Commerce,Montreal,0,2024/6/18
+10543,23,2.55,Science,Montreal,0,2024-05-25
+10544,30,2.58,Engineering,West Island,0,02/07/2024
+10545,28,2.21,Computer Science,Longueuil,1,2024/10/9
+10546,18,2.64,Science,Longueuil,0,2024-08-23
+10547,23,2.47,Commerce,Longueuil,0,11/12/2024
+10548,18,2.86,Science,West Island,0,2024/4/13
+10549,25,2.08,Arts,Other,0,2024-03-22
+10550,18,2.94,Computer Science,Laval,0,12/27/2024
+10551,27,2.89,Commerce,Laval,1,2024/4/24
+10552,24,2.72,Commerce,Laval,0,2024-12-21
+10553,27,2.54,Arts,Longueuil,1,08/13/2024
+10554,21,3.13,Arts,Longueuil,1,2024/5/20
+10555,17,1.8,Computer Science,Other,0,2024-04-07
+10556,31,3.08,Arts,Montreal,0,06/07/2024
+10557,21,2.95,Engineering,Montreal,0,2024/2/6
+10558,29,2.97,Commerce,Other,0,2024-11-19
+10559,24,3.03,Arts,Other,0,06/26/2024
+10560,25,2.41,Science,Montreal,0,2024/7/21
+10561,31,2.64,Science,Laval,0,2024-02-08
+10562,24,3.18,Computer Science,Longueuil,0,01/18/2024
+10563,29,3.06,Science,Laval,0,2024/10/10
+10564,17,2.92,Computer Science,Montreal,0,2024-05-23
+10565,26,1.89,Engineering,Other,0,01/14/2024
+10566,21,3.12,Engineering,Montreal,0,2024/5/7
+10567,21,3.5,Arts,Laval,0,2024-05-08
+10568,22,3.41,Commerce,West Island,0,10/03/2024
+10569,24,2.94,Commerce,Laval,0,2024/1/10
+10570,30,1.87,Computer Science,West Island,0,2024-02-10
+10571,17,3.37,Engineering,Laval,0,10/13/2024
+10572,22,2.71,Arts,Other,0,2024/9/18
+10573,18,1.28,Computer Science,West Island,0,2024-07-26
+10574,28,3.03,Arts,Other,0,08/23/2024
+10575,20,1.9,Engineering,West Island,0,2024/12/16
+10576,24,2.02,Engineering,Laval,1,2024-04-10
+10577,20,2.42,Science,Laval,1,01/05/2024
+10578,25,3.56,Science,Longueuil,0,2024/3/16
+10579,27,2.58,Science,Longueuil,1,2024-01-02
+10580,20,2.96,Engineering,Other,0,02/02/2024
+10581,22,3.85,Commerce,Laval,1,2024/11/18
+10582,17,3.76,Engineering,Laval,0,2024-08-05
+10583,24,2.74,Computer Science,Other,1,07/23/2024
+10584,26,2.66,Engineering,West Island,0,2024/4/19
+10585,19,2.04,Computer Science,Laval,0,2024-06-15
+10586,28,2.38,Science,Longueuil,0,09/26/2024
+10587,17,3.06,Science,West Island,1,2024/5/4
+10588,17,3.04,Commerce,Other,0,2024-11-09
+10589,17,2.87,Computer Science,Other,0,12/14/2024
+10590,20,3.4,Engineering,Longueuil,0,2024/4/27
+10591,22,2.34,Commerce,Laval,0,2024-03-03
+10592,22,2.77,Engineering,Montreal,0,04/17/2024
+10593,22,3.24,Commerce,Other,0,2024/10/25
+10594,26,3.15,Commerce,West Island,0,2024-09-04
+10595,20,3.44,Computer Science,Longueuil,0,07/20/2024
+10596,17,3.04,Engineering,Other,1,2024/11/19
+10597,17,2.61,Commerce,West Island,0,2024-10-10
+10598,33,3.02,Science,Longueuil,1,05/15/2024
+10599,17,2.2,Commerce,Laval,0,2024/3/26
+10600,21,1.82,Arts,Montreal,0,2024-09-13
+10601,29,3.15,Commerce,West Island,1,06/13/2024
+10602,24,2.77,Science,Montreal,0,2024/1/16
+10603,18,2.99,Commerce,West Island,0,2024-11-01
+10604,22,1.78,Engineering,Laval,1,12/22/2024
+10605,26,2.58,Computer Science,Longueuil,1,2024/2/2
+10606,28,2.44,Engineering,Montreal,0,2024-09-27
+10607,18,2.28,Science,Other,0,05/27/2024
+10608,26,1.45,Arts,West Island,0,2024/12/23
+10609,23,2.6,Science,Longueuil,0,2024-11-25
+10610,28,3.34,Engineering,Longueuil,0,01/17/2024
+10611,29,3.03,Arts,Montreal,0,2024/1/9
+10612,20,2.44,Engineering,Other,0,2024-02-17
+10613,17,2.79,Computer Science,Other,0,09/19/2024
+10614,24,3.25,Science,Other,0,2024/3/4
+10615,31,1.14,Engineering,Longueuil,0,2024-01-21
+10616,25,2.73,Computer Science,Other,0,07/09/2024
+10617,23,3.13,Commerce,West Island,0,2024/4/14
+10618,34,3.21,Commerce,Other,0,2024-05-08
+10619,17,3.82,Arts,Longueuil,0,04/08/2024
+10620,27,3.48,Computer Science,Laval,0,2024/12/24
+10621,19,2.99,Arts,Montreal,0,2024-09-21
+10622,22,2.98,Commerce,Montreal,0,01/02/2024
+10623,22,3.27,Computer Science,Laval,1,2024/3/21
+10624,30,2.48,Science,West Island,0,2024-10-25
+10625,17,2.78,Commerce,Montreal,1,02/20/2024
+10626,19,3.34,Engineering,Montreal,1,2024/1/19
+10627,17,3.97,Computer Science,West Island,0,2024-04-08
+10628,24,2.7,Commerce,West Island,0,02/19/2024
+10629,20,2.77,Computer Science,Other,0,2024/9/11
+10630,24,2.92,Science,West Island,0,2024-03-25
+10631,17,3.61,Engineering,West Island,0,04/20/2024
+10632,20,2.78,Arts,Laval,0,2024/5/9
+10633,27,3.68,Science,Other,1,2024-06-24
+10634,21,2.22,Engineering,West Island,0,04/21/2024
+10635,25,2.69,Arts,Laval,0,2024/10/6
+10636,25,2.68,Engineering,Montreal,0,2024-08-06
+10637,20,3.27,Commerce,Montreal,0,01/01/2024
+10638,17,3.43,Computer Science,Other,0,2024/6/21
+10639,27,1.89,Commerce,Longueuil,0,2024-03-03
+10640,23,2.25,Commerce,Other,0,06/08/2024
+10641,27,3.0,Commerce,Montreal,0,2024/3/20
+10642,17,2.4,Science,Montreal,0,2024-01-09
+10643,17,1.89,Computer Science,Laval,0,11/08/2024
+10644,17,3.42,Commerce,Laval,0,2024/5/2
+10645,18,3.1,Arts,Laval,0,2024-02-02
+10646,27,3.1,Engineering,Montreal,0,07/16/2024
+10647,25,2.51,Computer Science,Montreal,0,2024/6/4
+10648,22,3.42,Computer Science,Montreal,0,2024-03-27
+10649,23,2.66,Arts,West Island,0,09/01/2024
+10650,26,3.46,Computer Science,Other,0,2024/12/9
+10651,20,2.25,Computer Science,Longueuil,0,2024-06-05
+10652,24,2.29,Computer Science,Longueuil,0,06/25/2024
+10653,23,2.92,Arts,Other,0,2024/3/21
+10654,17,2.38,Engineering,Other,0,2024-11-04
+10655,20,3.21,Commerce,Other,0,03/02/2024
+10656,29,2.96,Commerce,Other,1,2024/8/3
+10657,20,2.25,Engineering,Laval,1,2024-03-20
+10658,21,2.84,Commerce,Longueuil,0,12/21/2024
+10659,19,2.59,Science,Other,0,2024/9/18
+10660,20,3.35,Science,Other,0,2024-06-14
+10661,28,2.42,Engineering,West Island,1,08/13/2024
+10662,21,2.54,Computer Science,West Island,0,2024/1/17
+10663,17,3.53,Science,Longueuil,1,2024-03-03
+10664,17,4.14,Engineering,Other,0,05/22/2024
+10665,19,4.0,Engineering,Other,0,2024/7/21
+10666,17,2.84,Arts,West Island,0,2024-09-19
+10667,17,2.93,Engineering,Longueuil,0,03/07/2024
+10668,26,3.72,Computer Science,Montreal,0,2024/7/6
+10669,26,2.73,Commerce,Montreal,1,2024-11-27
+10670,17,2.21,Science,Montreal,0,11/26/2024
+10671,26,2.87,Computer Science,Montreal,0,2024/9/21
+10672,24,3.07,Engineering,Laval,0,2024-08-22
+10673,18,2.3,Science,Laval,0,02/13/2024
+10674,26,1.81,Engineering,Laval,0,2024/8/24
+10675,17,1.94,Arts,West Island,0,2024-09-19
+10676,17,3.2,Commerce,Laval,0,02/12/2024
+10677,17,2.34,Science,Longueuil,0,2024/5/19
+10678,17,2.72,Arts,West Island,0,2024-03-03
+10679,26,2.93,Computer Science,West Island,0,04/11/2024
+10680,17,3.17,Computer Science,Montreal,1,2024/2/23
+10681,17,2.6,Arts,Montreal,0,2024-08-13
+10682,17,3.1,Science,Longueuil,0,06/16/2024
+10683,23,2.27,Computer Science,Laval,0,2024/2/16
+10684,20,2.58,Science,Montreal,0,2024-02-26
+10685,26,2.19,Commerce,Longueuil,0,12/06/2024
+10686,18,3.48,Science,Montreal,0,2024/3/19
+10687,17,2.78,Computer Science,West Island,0,2024-08-13
+10688,19,2.36,Computer Science,Longueuil,0,11/07/2024
+10689,22,2.59,Engineering,Longueuil,0,2024/11/2
+10690,17,2.67,Computer Science,Longueuil,0,2024-11-17
+10691,23,3.22,Computer Science,Laval,1,01/05/2024
+10692,31,1.84,Commerce,Montreal,0,2024/12/16
+10693,19,2.18,Engineering,Laval,0,2024-07-12
+10694,22,2.57,Computer Science,Laval,0,10/11/2024
+10695,29,4.3,Arts,West Island,0,2024/2/24
+10696,19,3.37,Engineering,Other,0,2024-03-03
+10697,18,2.73,Arts,West Island,0,11/16/2024
+10698,17,3.23,Science,Laval,0,2024/9/12
+10699,24,4.03,Commerce,Laval,0,2024-09-05
+10700,25,2.66,Engineering,Other,0,09/11/2024
+10701,21,2.58,Commerce,Other,0,2024/12/24
+10702,22,3.53,Computer Science,Other,0,2024-07-06
+10703,28,3.1,Computer Science,Montreal,0,08/19/2024
+10704,26,3.2,Arts,Longueuil,0,2024/12/8
+10705,17,2.5,Computer Science,Laval,0,2024-08-15
+10706,22,3.95,Engineering,Montreal,0,09/15/2024
+10707,22,3.83,Commerce,Longueuil,1,2024/2/2
+10708,25,3.14,Engineering,Other,0,2024-09-22
+10709,21,3.21,Engineering,Other,0,12/11/2024
+10710,19,1.58,Arts,Laval,0,2024/3/6
+10711,20,3.18,Computer Science,Longueuil,0,2024-02-06
+10712,17,2.68,Computer Science,Other,1,06/27/2024
+10713,22,3.06,Arts,West Island,0,2024/3/26
+10714,19,3.21,Engineering,Laval,0,2024-05-13
+10715,24,2.6,Engineering,Other,1,11/08/2024
+10716,17,1.79,Arts,Longueuil,1,2024/11/20
+10717,20,3.02,Engineering,Laval,0,2024-03-02
+10718,17,2.36,Arts,West Island,0,01/24/2024
+10719,17,2.6,Commerce,Montreal,0,2024/2/1
+10720,25,2.44,Commerce,Montreal,0,2024-10-02
+10721,20,2.6,Computer Science,Longueuil,1,07/10/2024
+10722,24,1.41,Computer Science,Montreal,0,2024/8/13
+10723,17,3.53,Commerce,Longueuil,0,2024-08-01
+10724,22,2.95,Commerce,West Island,0,06/08/2024
+10725,17,3.47,Computer Science,Montreal,0,2024/10/27
+10726,19,3.99,Computer Science,Montreal,0,2024-05-21
+10727,19,2.81,Computer Science,Montreal,0,03/02/2024
+10728,25,1.72,Computer Science,Montreal,0,2024/9/24
+10729,23,2.26,Engineering,West Island,0,2024-11-13
+10730,21,2.08,Science,Longueuil,0,11/27/2024
+10731,26,2.5,Commerce,Other,0,2024/2/9
+10732,23,2.85,Computer Science,Montreal,1,2024-01-09
+10733,24,1.6,Computer Science,Other,0,04/19/2024
+10734,26,3.01,Computer Science,West Island,0,2024/11/14
+10735,21,1.89,Engineering,Laval,0,2024-01-08
+10736,20,2.98,Computer Science,West Island,0,08/15/2024
+10737,23,2.73,Arts,Longueuil,0,2024/7/18
+10738,20,2.61,Engineering,Montreal,0,2024-12-09
+10739,24,2.76,Computer Science,Other,1,09/23/2024
+10740,27,2.48,Commerce,Montreal,0,2024/12/21
+10741,26,2.43,Arts,Other,0,2024-01-21
+10742,20,1.79,Commerce,Other,0,11/18/2024
+10743,17,2.78,Commerce,Laval,0,2024/11/7
+10744,21,3.91,Engineering,Other,1,2024-10-20
+10745,21,3.99,Engineering,Other,0,05/05/2024
+10746,27,3.59,Engineering,Montreal,0,2024/5/4
+10747,20,3.22,Commerce,West Island,0,2024-08-14
+10748,21,2.39,Commerce,Laval,0,05/05/2024
+10749,25,3.67,Science,Montreal,0,2024/6/4
+10750,19,2.77,Arts,Laval,0,2024-08-16
+10751,21,2.76,Commerce,Longueuil,0,08/27/2024
+10752,30,2.63,Commerce,Longueuil,0,2024/2/2
+10753,29,2.86,Engineering,Montreal,1,2024-01-12
+10754,25,2.54,Computer Science,West Island,0,02/03/2024
+10755,23,2.75,Computer Science,Longueuil,0,2024/10/15
+10756,17,2.15,Arts,West Island,0,2024-06-16
+10757,25,2.58,Commerce,Longueuil,1,12/14/2024
+10758,22,4.17,Arts,Longueuil,0,2024/7/2
+10759,23,2.76,Commerce,West Island,0,2024-12-19
+10760,19,2.66,Commerce,Montreal,0,09/14/2024
+10761,22,3.12,Engineering,Laval,0,2024/1/16
+10762,21,3.22,Commerce,West Island,0,2024-02-19
+10763,23,2.13,Computer Science,West Island,1,02/25/2024
+10764,29,2.68,Commerce,Laval,1,2024/10/12
+10765,24,3.35,Computer Science,West Island,0,2024-03-25
+10766,17,2.96,Arts,Laval,1,11/05/2024
+10767,17,2.87,Arts,Longueuil,0,2024/3/13
+10768,17,3.73,Computer Science,Other,0,2024-09-05
+10769,18,2.39,Commerce,West Island,0,12/11/2024
+10770,25,2.85,Commerce,West Island,0,2024/8/25
+10771,24,2.49,Computer Science,Longueuil,0,2024-02-27
+10772,19,3.69,Science,West Island,0,05/13/2024
+10773,23,1.63,Engineering,West Island,1,2024/2/8
+10774,18,2.4,Science,Montreal,0,2024-10-09
+10775,17,2.48,Arts,Longueuil,0,12/25/2024
+10776,17,3.2,Commerce,Laval,0,2024/7/12
+10777,17,3.16,Computer Science,Other,0,2024-03-06
+10778,29,3.64,Science,Laval,0,11/23/2024
+10779,17,1.86,Science,Montreal,0,2024/1/14
+10780,28,3.25,Computer Science,Other,0,2024-12-12
+10781,28,2.62,Computer Science,Other,1,08/25/2024
+10782,21,2.4,Engineering,Other,0,2024/2/21
+10783,22,3.12,Computer Science,West Island,0,2024-07-01
+10784,19,2.25,Computer Science,Longueuil,0,09/27/2024
+10785,22,1.55,Commerce,Montreal,0,2024/8/13
+10786,25,2.58,Arts,Laval,0,2024-05-05
+10787,22,1.9,Science,West Island,1,08/25/2024
+10788,27,2.41,Commerce,Laval,0,2024/3/12
+10789,28,3.02,Commerce,Laval,0,2024-10-19
+10790,23,2.99,Commerce,Other,1,07/21/2024
+10791,23,3.75,Commerce,Longueuil,0,2024/12/6
+10792,21,2.68,Computer Science,Laval,0,2024-02-27
+10793,23,1.88,Arts,Longueuil,1,03/16/2024
+10794,17,2.35,Computer Science,Other,1,2024/11/2
+10795,24,2.25,Computer Science,West Island,0,2024-08-15
+10796,23,2.07,Science,Longueuil,0,08/01/2024
+10797,17,3.06,Science,Longueuil,0,2024/8/27
+10798,32,2.41,Commerce,West Island,0,2024-10-18
+10799,17,1.61,Engineering,West Island,0,02/11/2024
+10800,17,3.22,Arts,Other,0,2024/4/22
+10801,23,2.73,Commerce,Laval,0,2024-08-22
+10802,17,3.01,Commerce,Longueuil,1,05/19/2024
+10803,18,2.86,Science,Montreal,0,2024/5/7
+10804,17,3.18,Computer Science,West Island,0,2024-05-03
+10805,17,2.82,Computer Science,West Island,1,11/24/2024
+10806,21,3.54,Commerce,Montreal,0,2024/5/24
+10807,23,3.05,Engineering,Other,0,2024-04-10
+10808,27,3.04,Science,West Island,0,02/11/2024
+10809,26,3.05,Engineering,Montreal,0,2024/6/11
+10810,28,1.93,Computer Science,Other,0,2024-11-08
+10811,25,2.7,Science,Other,0,07/26/2024
+10812,19,2.64,Computer Science,Montreal,1,2024/5/15
+10813,27,2.92,Arts,Laval,1,2024-11-20
+10814,19,1.98,Computer Science,West Island,1,09/17/2024
+10815,19,3.78,Arts,West Island,0,2024/3/3
+10816,29,2.86,Arts,Longueuil,0,2024-05-02
+10817,26,2.07,Engineering,Laval,0,07/04/2024
+10818,23,1.77,Commerce,Other,0,2024/8/14
+10819,25,2.63,Science,West Island,0,2024-12-17
+10820,26,2.75,Science,Laval,0,12/27/2024
+10821,17,2.37,Commerce,Longueuil,1,2024/3/25
+10822,21,2.86,Commerce,Montreal,0,2024-07-20
+10823,17,2.42,Computer Science,West Island,1,05/11/2024
+10824,22,3.13,Arts,Montreal,0,2024/1/10
+10825,18,2.37,Computer Science,Laval,1,2024-04-19
+10826,29,2.78,Computer Science,Laval,1,06/10/2024
+10827,24,3.39,Science,Laval,0,2024/2/21
+10828,18,4.3,Engineering,Longueuil,1,2024-06-20
+10829,22,2.2,Engineering,West Island,0,04/04/2024
+10830,17,2.52,Science,Montreal,0,2024/2/22
+10831,22,2.3,Science,Montreal,0,2024-09-03
+10832,24,3.27,Arts,Montreal,0,03/09/2024
+10833,23,2.11,Arts,Other,0,2024/7/27
+10834,17,2.51,Engineering,Montreal,1,2024-09-18
+10835,20,2.78,Engineering,West Island,0,04/24/2024
+10836,24,2.21,Commerce,Other,0,2024/12/26
+10837,23,2.23,Computer Science,Other,0,2024-10-08
+10838,28,2.51,Engineering,Longueuil,0,01/22/2024
+10839,17,1.54,Commerce,Montreal,1,2024/5/11
+10840,24,1.93,Computer Science,West Island,0,2024-10-02
+10841,18,2.55,Commerce,West Island,0,01/03/2024
+10842,23,2.89,Commerce,Longueuil,0,2024/3/4
+10843,24,2.69,Engineering,Laval,0,2024-08-18
+10844,25,1.74,Computer Science,Other,1,09/18/2024
+10845,19,2.52,Science,Montreal,0,2024/7/23
+10846,23,3.28,Engineering,Longueuil,0,2024-09-08
+10847,17,3.13,Commerce,Longueuil,1,03/21/2024
+10848,17,2.75,Science,Longueuil,1,2024/5/8
+10849,24,2.27,Engineering,Longueuil,1,2024-04-09
+10850,21,3.18,Commerce,Longueuil,0,01/18/2024
+10851,17,2.45,Science,Longueuil,0,2024/6/11
+10852,17,2.1,Computer Science,Laval,1,2024-02-27
+10853,22,2.32,Engineering,Longueuil,0,09/09/2024
+10854,29,3.67,Science,West Island,0,2024/2/7
+10855,27,2.93,Arts,Montreal,0,2024-06-24
+10856,26,3.5,Engineering,Other,0,10/24/2024
+10857,17,2.51,Science,West Island,0,2024/6/5
+10858,21,3.36,Arts,West Island,0,2024-03-10
+10859,24,2.44,Engineering,Laval,0,02/14/2024
+10860,24,2.71,Commerce,Other,0,2024/1/2
+10861,24,4.29,Computer Science,Laval,1,2024-08-11
+10862,21,3.26,Engineering,Other,0,12/21/2024
+10863,30,2.5,Computer Science,West Island,0,2024/4/21
+10864,29,2.75,Arts,Other,1,2024-08-05
+10865,21,3.0,Science,West Island,1,07/09/2024
+10866,17,3.53,Computer Science,Other,1,2024/1/8
+10867,32,2.51,Computer Science,West Island,0,2024-03-19
+10868,19,1.76,Engineering,Longueuil,0,06/04/2024
+10869,28,2.63,Computer Science,Other,0,2024/6/27
+10870,31,2.81,Science,Longueuil,0,2024-09-04
+10871,17,2.87,Commerce,Other,0,03/15/2024
+10872,23,3.59,Engineering,Montreal,1,2024/7/19
+10873,20,2.99,Computer Science,Laval,0,2024-04-26
+10874,24,3.29,Engineering,Longueuil,0,04/17/2024
+10875,23,2.14,Computer Science,Other,0,2024/7/24
+10876,31,3.32,Commerce,Longueuil,0,2024-05-15
+10877,25,4.06,Computer Science,Longueuil,0,11/06/2024
+10878,22,3.26,Commerce,Laval,0,2024/6/12
+10879,27,2.95,Engineering,Longueuil,0,2024-03-17
+10880,20,2.89,Commerce,Other,0,01/15/2024
+10881,20,3.87,Commerce,Laval,0,2024/12/22
+10882,33,2.24,Computer Science,Other,0,2024-08-15
+10883,18,2.73,Commerce,Laval,1,11/11/2024
+10884,19,3.08,Arts,Longueuil,0,2024/3/14
+10885,22,3.25,Science,Longueuil,0,2024-07-15
+10886,17,2.54,Commerce,Other,1,09/01/2024
+10887,17,2.98,Engineering,Montreal,0,2024/4/9
+10888,27,2.63,Computer Science,Montreal,0,2024-08-16
+10889,18,2.87,Commerce,West Island,0,12/20/2024
+10890,19,2.72,Commerce,Longueuil,0,2024/5/12
+10891,20,2.12,Computer Science,Laval,1,2024-11-21
+10892,17,2.79,Computer Science,Other,0,01/14/2024
+10893,17,3.33,Engineering,West Island,0,2024/3/10
+10894,23,2.22,Commerce,Montreal,0,2024-11-07
+10895,34,2.66,Engineering,West Island,0,06/22/2024
+10896,25,3.2,Arts,Longueuil,0,2024/10/25
+10897,25,2.16,Commerce,West Island,1,2024-09-20
+10898,17,2.91,Arts,Montreal,0,05/06/2024
+10899,22,2.16,Science,Montreal,0,2024/9/20
+10900,17,3.48,Commerce,Longueuil,0,2024-10-14
+10901,26,4.19,Arts,Longueuil,0,01/25/2024
+10902,21,4.01,Computer Science,West Island,1,2024/9/1
+10903,22,2.67,Science,Laval,0,2024-03-21
+10904,21,3.24,Computer Science,Montreal,0,09/13/2024
+10905,19,2.87,Commerce,West Island,0,2024/6/24
+10906,17,2.86,Computer Science,Other,0,2024-08-17
+10907,25,3.73,Commerce,West Island,1,03/01/2024
+10908,17,2.01,Engineering,Montreal,0,2024/10/19
+10909,17,3.43,Commerce,Longueuil,0,2024-12-15
+10910,20,2.77,Commerce,Other,0,09/07/2024
+10911,18,3.65,Arts,West Island,0,2024/6/4
+10912,23,2.91,Arts,Laval,0,2024-02-11
+10913,27,2.4,Engineering,Montreal,0,02/16/2024
+10914,23,2.97,Commerce,Longueuil,0,2024/4/13
+10915,23,3.24,Computer Science,Other,0,2024-09-01
+10916,22,2.82,Computer Science,Laval,0,06/04/2024
+10917,26,3.09,Commerce,Other,0,2024/2/19
+10918,17,2.49,Arts,Longueuil,0,2024-06-15
+10919,24,1.52,Commerce,Other,0,10/21/2024
+10920,17,3.34,Science,Laval,0,2024/2/12
+10921,17,3.22,Commerce,Other,0,2024-07-07
+10922,22,2.89,Commerce,Laval,0,07/22/2024
+10923,20,2.84,Science,Longueuil,0,2024/9/6
+10924,25,3.42,Engineering,Montreal,0,2024-08-02
+10925,27,2.53,Commerce,Other,0,03/10/2024
+10926,17,2.38,Engineering,Longueuil,0,2024/7/13
+10927,21,2.69,Arts,Longueuil,0,2024-03-06
+10928,31,3.51,Commerce,Montreal,0,04/26/2024
+10929,26,1.97,Commerce,Laval,0,2024/6/7
+10930,29,3.52,Commerce,Longueuil,0,2024-08-04
+10931,22,2.42,Arts,Longueuil,1,01/18/2024
+10932,17,2.14,Arts,Montreal,0,2024/1/4
+10933,17,3.56,Science,Other,0,2024-04-08
+10934,25,2.74,Engineering,Longueuil,0,08/12/2024
+10935,26,2.02,Commerce,West Island,0,2024/8/8
+10936,18,2.58,Arts,Montreal,0,2024-03-18
+10937,20,3.36,Commerce,Other,0,02/04/2024
+10938,23,3.52,Computer Science,Montreal,0,2024/6/18
+10939,17,2.54,Computer Science,Montreal,0,2024-07-04
+10940,20,3.04,Science,Longueuil,0,11/16/2024
+10941,30,3.23,Commerce,Other,0,2024/8/27
+10942,33,2.41,Arts,Other,0,2024-09-22
+10943,21,3.01,Engineering,Other,1,02/26/2024
+10944,31,2.78,Science,Longueuil,0,2024/11/15
+10945,19,2.48,Science,Longueuil,0,2024-07-05
+10946,18,2.5,Computer Science,Longueuil,0,04/10/2024
+10947,17,2.84,Computer Science,Other,0,2024/6/21
+10948,26,2.82,Science,Other,0,2024-11-04
+10949,20,2.46,Science,Montreal,0,07/18/2024
+10950,33,2.54,Arts,Longueuil,1,2024/1/9
+10951,23,3.47,Computer Science,Laval,0,2024-11-25
+10952,23,2.93,Commerce,West Island,0,09/10/2024
+10953,17,3.33,Engineering,Montreal,0,2024/3/9
+10954,29,3.52,Science,Longueuil,0,2024-07-08
+10955,20,3.15,Commerce,West Island,0,06/15/2024
+10956,21,4.16,Computer Science,Other,1,2024/9/26
+10957,17,2.3,Arts,Other,0,2024-01-15
+10958,26,3.29,Arts,West Island,0,07/21/2024
+10959,27,2.61,Arts,Other,0,2024/2/15
+10960,19,3.91,Computer Science,Montreal,0,2024-02-03
+10961,22,3.82,Commerce,Montreal,0,04/16/2024
+10962,24,1.63,Commerce,Longueuil,0,2024/6/17
+10963,27,2.22,Arts,West Island,0,2024-06-17
+10964,22,3.2,Computer Science,Montreal,0,08/09/2024
+10965,30,3.27,Computer Science,Longueuil,0,2024/3/8
+10966,21,3.24,Commerce,Other,0,2024-11-09
+10967,19,2.76,Engineering,Laval,0,12/01/2024
+10968,19,3.07,Computer Science,Laval,0,2024/10/5
+10969,17,3.19,Computer Science,Other,1,2024-02-08
+10970,18,2.75,Commerce,West Island,0,02/14/2024
+10971,27,3.42,Science,Longueuil,0,2024/9/25
+10972,23,1.44,Commerce,Montreal,0,2024-07-19
+10973,18,3.18,Commerce,Montreal,0,09/14/2024
+10974,23,2.18,Computer Science,Longueuil,1,2024/12/20
+10975,17,3.38,Arts,Laval,0,2024-02-13
+10976,20,2.66,Arts,Montreal,0,09/02/2024
+10977,24,2.27,Arts,West Island,0,2024/2/19
+10978,25,3.02,Commerce,Other,0,2024-06-20
+10979,18,2.25,Engineering,Other,0,04/18/2024
+10980,26,2.25,Computer Science,Laval,0,2024/12/24
+10981,31,1.86,Arts,Montreal,0,2024-04-22
+10982,20,2.78,Engineering,Laval,0,11/23/2024
+10983,25,3.1,Science,Longueuil,0,2024/9/2
+10984,17,3.41,Commerce,West Island,0,2024-09-27
+10985,17,2.71,Commerce,Montreal,0,05/16/2024
+10986,25,3.43,Commerce,Longueuil,0,2024/4/17
+10987,22,2.81,Commerce,Other,0,2024-04-17
+10988,23,2.74,Science,Longueuil,0,06/08/2024
+10989,19,3.14,Commerce,Montreal,0,2024/9/9
+10990,20,3.44,Engineering,Montreal,1,2024-07-24
+10991,26,2.6,Engineering,Other,0,11/17/2024
+10992,30,2.65,Arts,West Island,0,2024/11/26
+10993,21,2.7,Commerce,Longueuil,0,2024-04-06
+10994,17,2.85,Commerce,Longueuil,0,04/16/2024
+10995,28,2.26,Computer Science,West Island,0,2024/2/17
+10996,25,3.42,Computer Science,Longueuil,0,2024-04-01
+10997,25,2.56,Arts,West Island,0,01/17/2024
+10998,23,3.08,Arts,Longueuil,1,2024/6/11
+10999,33,2.3,Engineering,Longueuil,0,2024-05-12
+11000,22,3.02,Commerce,Laval,0,08/06/2024
+11001,24,3.03,Computer Science,Longueuil,0,2024/12/17
+11002,17,2.55,Engineering,Montreal,0,2024-03-19
+11003,19,4.01,Commerce,Laval,0,05/25/2024
+11004,18,3.02,Engineering,Montreal,0,2024/12/23
+11005,22,3.87,Commerce,Laval,0,2024-09-27
+11006,23,3.38,Arts,Laval,0,05/27/2024
+11007,18,2.4,Computer Science,Montreal,0,2024/4/19
+11008,30,2.57,Commerce,Other,0,2024-11-08
+11009,17,3.06,Engineering,Laval,0,08/15/2024
+11010,19,2.84,Computer Science,West Island,0,2024/11/3
+11011,23,2.83,Engineering,West Island,0,2024-07-16
+11012,17,2.63,Science,Montreal,0,05/09/2024
+11013,25,1.71,Arts,Longueuil,0,2024/9/15
+11014,25,2.66,Commerce,West Island,0,2024-11-21
+11015,20,1.47,Computer Science,Longueuil,0,11/02/2024
+11016,31,3.02,Computer Science,West Island,1,2024/9/24
+11017,22,2.36,Arts,Longueuil,1,2024-10-02
+11018,23,2.37,Science,Other,0,01/14/2024
+11019,17,2.67,Science,Other,0,2024/10/6
+11020,17,2.96,Engineering,West Island,0,2024-06-02
+11021,19,1.94,Commerce,Other,0,06/13/2024
+11022,20,1.75,Science,Laval,1,2024/5/8
+11023,19,2.16,Science,Laval,0,2024-09-03
+11024,26,1.57,Computer Science,Other,0,10/23/2024
+11025,17,2.22,Commerce,Longueuil,0,2024/2/7
+11026,17,3.75,Computer Science,Other,0,2024-07-26
+11027,17,2.17,Computer Science,Other,0,11/17/2024
+11028,28,3.19,Science,Longueuil,0,2024/1/10
+11029,19,1.98,Commerce,Laval,0,2024-07-02
+11030,19,2.98,Engineering,Laval,0,06/24/2024
+11031,17,2.61,Engineering,West Island,0,2024/1/3
+11032,26,2.76,Computer Science,Montreal,0,2024-10-21
+11033,20,3.14,Science,West Island,1,12/15/2024
+11034,23,3.85,Commerce,Laval,1,2024/4/13
+11035,17,2.92,Computer Science,West Island,0,2024-05-03
+11036,28,2.87,Science,Laval,0,11/12/2024
+11037,24,2.22,Science,Longueuil,0,2024/5/1
+11038,25,3.15,Computer Science,Other,0,2024-05-21
+11039,28,2.65,Science,West Island,0,01/20/2024
+11040,21,3.3,Engineering,Montreal,0,2024/5/4
+11041,21,2.77,Computer Science,Laval,0,2024-06-14
+11042,25,3.84,Arts,Longueuil,0,10/05/2024
+11043,24,1.61,Computer Science,Other,0,2024/10/20
+11044,21,2.62,Engineering,Longueuil,0,2024-08-06
+11045,22,3.33,Science,Longueuil,0,03/05/2024
+11046,19,2.59,Engineering,Laval,0,2024/9/8
+11047,25,2.32,Computer Science,Laval,0,2024-10-27
+11048,26,2.64,Arts,Longueuil,0,11/23/2024
+11049,22,1.97,Computer Science,West Island,0,2024/8/11
+11050,31,2.87,Engineering,West Island,0,2024-04-22
+11051,17,4.26,Arts,West Island,1,08/10/2024
+11052,21,3.49,Arts,Laval,0,2024/5/6
+11053,30,2.13,Arts,Other,0,2024-02-25
+11054,20,2.28,Engineering,West Island,0,12/01/2024
+11055,17,2.56,Commerce,West Island,0,2024/2/22
+11056,29,3.4,Commerce,Other,1,2024-05-26
+11057,24,2.31,Computer Science,Longueuil,1,11/03/2024
+11058,17,2.39,Arts,Other,0,2024/7/24
+11059,26,3.33,Computer Science,Laval,0,2024-01-22
+11060,17,3.32,Commerce,Other,0,04/02/2024
+11061,17,2.58,Computer Science,Longueuil,0,2024/8/12
+11062,21,2.13,Computer Science,West Island,0,2024-03-08
+11063,19,1.87,Computer Science,Laval,0,09/11/2024
+11064,17,2.38,Arts,West Island,0,2024/11/11
+11065,20,1.46,Computer Science,West Island,0,2024-01-11
+11066,17,3.25,Arts,Montreal,0,02/01/2024
+11067,22,2.42,Computer Science,Other,0,2024/11/8
+11068,22,3.09,Engineering,West Island,0,2024-12-08
+11069,25,3.92,Computer Science,Longueuil,0,12/18/2024
+11070,19,3.5,Arts,West Island,0,2024/2/19
+11071,17,2.11,Computer Science,Laval,0,2024-01-21
+11072,17,3.32,Arts,West Island,0,06/18/2024
+11073,21,3.49,Engineering,Montreal,0,2024/1/25
+11074,29,2.35,Arts,Laval,0,2024-02-16
+11075,26,2.23,Commerce,Other,0,01/09/2024
+11076,19,2.73,Engineering,Other,0,2024/12/2
+11077,26,1.84,Science,Laval,1,2024-01-20
+11078,17,3.68,Computer Science,West Island,1,05/16/2024
+11079,27,1.36,Engineering,West Island,0,2024/9/5
+11080,20,2.14,Computer Science,West Island,0,2024-08-14
+11081,26,2.64,Commerce,Other,0,05/26/2024
+11082,25,2.66,Science,Laval,1,2024/2/17
+11083,20,2.9,Engineering,Other,0,2024-01-09
+11084,23,2.96,Computer Science,Longueuil,0,05/22/2024
+11085,17,2.67,Arts,Longueuil,0,2024/9/11
+11086,21,3.48,Computer Science,Longueuil,1,2024-11-01
+11087,27,1.52,Engineering,Other,0,09/03/2024
+11088,42,2.8,Computer Science,Other,0,2024/4/26
+11089,25,2.37,Engineering,Longueuil,0,2024-02-03
+11090,22,2.88,Engineering,Montreal,1,02/22/2024
+11091,17,2.93,Science,Other,0,2024/6/1
+11092,27,2.25,Engineering,Montreal,0,2024-05-12
+11093,17,2.42,Computer Science,West Island,0,02/08/2024
+11094,18,3.28,Commerce,Laval,0,2024/6/10
+11095,24,3.01,Engineering,Montreal,0,2024-07-03
+11096,17,2.39,Engineering,Other,0,06/11/2024
+11097,29,4.02,Science,Other,0,2024/11/21
+11098,27,4.19,Engineering,Laval,0,2024-09-15
+11099,19,1.92,Commerce,Montreal,0,10/04/2024
+11100,19,2.98,Computer Science,West Island,0,2024/9/22
+11101,17,4.3,Engineering,Other,0,2024-10-24
+11102,17,3.27,Engineering,Laval,0,10/13/2024
+11103,24,2.93,Computer Science,Montreal,0,2024/11/10
+11104,25,2.68,Commerce,Montreal,0,2024-03-01
+11105,24,2.48,Engineering,West Island,0,01/02/2024
+11106,23,2.67,Engineering,Other,0,2024/2/11
+11107,19,2.47,Science,Montreal,0,2024-04-04
+11108,24,3.25,Commerce,Montreal,0,08/27/2024
+11109,17,2.56,Computer Science,Longueuil,0,2024/1/18
+11110,22,2.54,Commerce,Longueuil,0,2024-10-09
+11111,29,2.08,Arts,Laval,1,05/16/2024
+11112,28,2.77,Engineering,Montreal,0,2024/4/5
+11113,19,2.26,Computer Science,Other,0,2024-10-25
+11114,20,2.69,Commerce,Other,0,10/14/2024
+11115,29,3.43,Engineering,Laval,0,2024/11/19
+11116,31,3.02,Computer Science,Laval,0,2024-09-05
+11117,17,3.1,Computer Science,West Island,0,01/13/2024
+11118,20,3.01,Science,Longueuil,0,2024/3/20
+11119,23,2.84,Arts,Other,0,2024-08-11
+11120,28,2.72,Arts,Other,0,07/02/2024
+11121,18,2.62,Science,Montreal,0,2024/7/13
+11122,25,3.26,Engineering,Laval,0,2024-02-23
+11123,20,2.15,Arts,West Island,0,07/13/2024
+11124,34,3.6,Commerce,Montreal,0,2024/9/27
+11125,24,2.82,Arts,Montreal,0,2024-06-16
+11126,21,2.35,Commerce,Laval,0,09/24/2024
+11127,20,2.51,Commerce,West Island,0,2024/5/1
+11128,27,2.39,Commerce,Other,0,2024-09-18
+11129,25,2.9,Computer Science,Other,0,02/14/2024
+11130,17,2.37,Computer Science,Laval,1,2024/8/10
+11131,23,3.49,Computer Science,Montreal,0,2024-02-25
+11132,17,2.33,Arts,Montreal,1,08/03/2024
+11133,18,1.44,Arts,Other,0,2024/2/14
+11134,17,2.36,Science,West Island,0,2024-11-09
+11135,17,1.59,Computer Science,Longueuil,0,03/26/2024
+11136,18,2.78,Computer Science,Longueuil,1,2024/8/22
+11137,17,3.44,Science,Laval,0,2024-05-06
+11138,24,3.19,Engineering,West Island,1,02/04/2024
+11139,26,2.0,Computer Science,Other,0,2024/7/1
+11140,21,2.34,Computer Science,West Island,1,2024-07-05
+11141,17,3.87,Commerce,Laval,1,10/26/2024
+11142,26,2.99,Commerce,Laval,0,2024/10/24
+11143,17,2.8,Computer Science,Laval,1,2024-11-22
+11144,17,3.43,Engineering,West Island,0,06/11/2024
+11145,25,4.27,Engineering,Laval,0,2024/6/14
+11146,25,3.58,Science,Longueuil,0,2024-03-16
+11147,27,2.88,Science,Other,0,02/22/2024
+11148,21,3.01,Engineering,Other,0,2024/2/1
+11149,17,3.17,Arts,Other,0,2024-11-05
+11150,19,2.43,Engineering,Montreal,0,01/16/2024
+11151,25,2.16,Engineering,Longueuil,0,2024/1/4
+11152,18,2.83,Commerce,Laval,0,2024-06-26
+11153,18,2.23,Commerce,Longueuil,0,11/02/2024
+11154,17,2.76,Arts,Longueuil,0,2024/5/27
+11155,17,2.86,Computer Science,Longueuil,0,2024-02-06
+11156,26,4.2,Computer Science,Longueuil,0,10/06/2024
+11157,24,2.29,Science,Other,0,2024/2/12
+11158,17,2.73,Arts,West Island,0,2024-11-18
+11159,17,2.7,Commerce,Montreal,1,12/27/2024
+11160,19,3.06,Commerce,Laval,1,2024/8/13
+11161,25,3.43,Engineering,West Island,0,2024-12-25
+11162,17,2.51,Arts,West Island,0,07/25/2024
+11163,21,2.31,Computer Science,Other,0,2024/6/27
+11164,17,1.82,Science,Longueuil,0,2024-05-10
+11165,17,2.24,Commerce,Longueuil,0,05/13/2024
+11166,24,3.12,Commerce,Other,0,2024/1/1
+11167,26,2.83,Commerce,Longueuil,1,2024-07-11
+11168,17,2.19,Engineering,Montreal,0,12/10/2024
+11169,18,2.58,Engineering,Other,1,2024/7/4
+11170,26,2.82,Arts,Longueuil,0,2024-02-23
+11171,20,3.1,Science,Longueuil,0,08/08/2024
+11172,19,2.44,Engineering,West Island,1,2024/11/4
+11173,24,2.65,Computer Science,Laval,0,2024-09-04
+11174,23,1.71,Commerce,Other,0,02/01/2024
+11175,27,2.11,Commerce,Other,1,2024/8/21
+11176,26,3.77,Science,Montreal,0,2024-04-15
+11177,19,1.49,Engineering,Longueuil,0,10/15/2024
+11178,21,2.6,Commerce,Montreal,0,2024/2/12
+11179,21,2.93,Arts,West Island,0,2024-09-27
+11180,17,2.58,Science,Longueuil,1,10/11/2024
+11181,17,2.32,Commerce,Laval,1,2024/2/13
+11182,27,2.76,Arts,Montreal,1,2024-04-19
+11183,17,2.8,Commerce,West Island,0,03/26/2024
+11184,27,2.75,Science,Montreal,1,2024/2/24
+11185,23,1.67,Computer Science,Laval,1,2024-03-24
+11186,21,2.71,Commerce,Longueuil,0,12/05/2024
+11187,24,2.29,Commerce,West Island,0,2024/12/26
+11188,24,2.47,Arts,Laval,0,2024-04-23
+11189,28,2.94,Computer Science,Longueuil,0,02/09/2024
+11190,20,3.18,Computer Science,West Island,0,2024/1/22
+11191,21,3.34,Commerce,Other,0,2024-03-26
+11192,21,2.5,Commerce,Other,0,08/21/2024
+11193,31,3.35,Computer Science,Longueuil,0,2024/5/20
+11194,27,3.5,Science,Montreal,0,2024-12-23
+11195,17,3.48,Engineering,Other,0,01/24/2024
+11196,20,3.63,Arts,West Island,0,2024/7/22
+11197,18,2.71,Engineering,Longueuil,0,2024-11-03
+11198,22,2.7,Computer Science,West Island,0,07/06/2024
+11199,23,3.3,Commerce,West Island,0,2024/5/4
+11049,22,1.97,Computer Science,DUPLICATE_RECORD,0,2024/8/11
+10476,20,2.07,Science,DUPLICATE_RECORD,0,2024/10/11
+10061,21,2.52,Science,DUPLICATE_RECORD,0,09/01/2024
+10910,20,2.77,Commerce,DUPLICATE_RECORD,0,09/07/2024
+10068,19,2.01,Computer Science,DUPLICATE_RECORD,0,2024/2/24
